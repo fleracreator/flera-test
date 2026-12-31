@@ -930,12 +930,13 @@
       position: relative;
     }
 
-    .testimonial-box {
+        .testimonial-box {
       max-width: 920px;
       margin: 0 auto;
       text-align: center;
       padding: 20px;
       position: relative;
+      touch-action: pan-y;
     }
 
     .quote-mark {
@@ -2482,6 +2483,32 @@
     dots.forEach(dot => {
       dot.addEventListener('click', () => showSlide(Number(dot.dataset.slide)));
     });
+   
+    const testimonialBox = document.querySelector('.testimonial-box');
+    if (testimonialBox && slides.length > 1) {
+      let touchStartX = 0;
+      let touchStartY = 0;
+
+      testimonialBox.addEventListener('touchstart', (e) => {
+        const touch = e.changedTouches[0];
+        touchStartX = touch.clientX;
+        touchStartY = touch.clientY;
+      }, { passive: true });
+
+      testimonialBox.addEventListener('touchend', (e) => {
+        const touch = e.changedTouches[0];
+        const deltaX = touch.clientX - touchStartX;
+        const deltaY = touch.clientY - touchStartY;
+
+        if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY)) {
+          if (deltaX < 0) {
+            showSlide(activeSlide + 1);
+          } else {
+            showSlide(activeSlide - 1);
+          }
+        }
+      }, { passive: true });
+    }
 
     if (slides.length > 1) {
       setInterval(() => showSlide(activeSlide + 1), 6500);
