@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy - FLERA Experiences. How we collect, use, and safeguard your personal information.">
+  <title>Privacy Policy | FLERA Experiences</title>
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+
+  <!-- High-Fashion Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Syne:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* -------------------- ATELIER DESIGN TOKENS -------------------- */
+    :root {
+      --bg-cream: #FAF8FB;
+      --bg-surface: #FFFFFF;
+      --bg-surface-elevated: #F4EEF7;
+      --bg-lavender-tint: #EFE6F4;
+      --text-dark: #1E1721;
+      --text-muted: #584E5C;
+      --text-subtle: #877B8C;
+      --brand-orange: #E27D19;
+      --brand-orange-deep: #C4660E;
+      --brand-orange-glow: rgba(226, 125, 25, 0.25);
+      --brand-lavender: #C7AED6;
+      --brand-lavender-deep: #9E7EB3;
+      --brand-lavender-soft: rgba(199, 174, 214, 0.22);
+      --brand-olive: #8F9D38;
+      --gold-accent: var(--brand-orange);
+      --gold-glow: var(--brand-orange-glow);
+      --gold-deep: var(--brand-orange-deep);
+      --lilac-accent: var(--brand-lavender);
+      --lilac-soft: var(--brand-lavender-soft);
+      --line-subtle: rgba(30, 23, 33, 0.08);
+      --line-lavender: rgba(199, 174, 214, 0.48);
+      --line-accent: rgba(226, 125, 25, 0.42);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-accent: 'Syne', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --ease-luxury: cubic-bezier(0.19, 1, 0.22, 1);
+      --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.72;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(226, 125, 25, 0.055) 0%, transparent 45%),
+        radial-gradient(circle at 88% 72%, rgba(199, 174, 214, 0.2) 0%, transparent 52%),
+        radial-gradient(#dcd1e2 0.75px, transparent 0.75px);
+      background-size: 100% 100%, 100% 100%, 36px 36px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.4s var(--ease-luxury);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-heading);
+      letter-spacing: -0.015em;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    /* -------------------- NAVIGATION -------------------- */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 16px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 2000;
+      background: rgba(250, 248, 251, 0.94);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--line-lavender);
+      box-shadow: 0 8px 32px rgba(30, 23, 33, 0.04);
+      transition: all 0.5s var(--ease-luxury);
+    }
+
+    .logo-container img {
+      height: 44px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      font-family: var(--font-accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      position: relative;
+      padding: 6px 0;
+      opacity: 0.85;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--gold-accent);
+      transition: width 0.4s var(--ease-luxury);
+    }
+
+    .nav-links a:hover {
+      opacity: 1;
+      color: var(--gold-accent);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: var(--text-dark);
+      line-height: 1;
+      padding: 4px;
+    }
+
+    /* -------------------- PAGE HEADER -------------------- */
+    .policy-hero {
+      padding: 145px 24px 64px;
+      text-align: center;
+      background: var(--bg-surface-elevated);
+      border-bottom: 1px solid var(--line-lavender);
+      position: relative;
+    }
+
+    .eyebrow {
+      font-family: var(--font-accent);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-accent);
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .policy-hero h1 {
+      font-size: clamp(2.6rem, 4.6vw, 3.8rem);
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.15;
+    }
+
+    .policy-hero h1::after {
+      content: '';
+      display: block;
+      width: 56px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--brand-orange), var(--brand-lavender-deep));
+      margin: 18px auto 0;
+      border-radius: 2px;
+    }
+
+    .policy-meta {
+      margin-top: 18px;
+      font-size: 0.94rem;
+      color: var(--text-subtle);
+    }
+
+    /* -------------------- POLICY CONTENT -------------------- */
+    .policy-main {
+      padding: 64px 0 96px;
+    }
+
+    .policy-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .policy-toc {
+      position: sticky;
+      top: 96px;
+      background: var(--bg-surface);
+      border: 1px solid var(--line-lavender);
+      border-radius: 4px;
+      padding: 26px 22px;
+      box-shadow: 0 12px 32px rgba(158, 126, 179, 0.08);
+    }
+
+    .policy-toc h3 {
+      font-family: var(--font-accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-accent);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+
+    .policy-toc ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .policy-toc a {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+      display: block;
+      padding-left: 10px;
+      border-left: 2px solid transparent;
+    }
+
+    .policy-toc a:hover {
+      color: var(--brand-orange);
+      border-left-color: var(--brand-orange);
+    }
+
+    .policy-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--line-lavender);
+      border-radius: 4px;
+      padding: 48px 52px;
+      box-shadow: 0 20px 50px rgba(158, 126, 179, 0.09);
+      position: relative;
+    }
+
+    .policy-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--brand-orange), var(--brand-lavender));
+    }
+
+    .policy-section {
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--line-subtle);
+      scroll-margin-top: 96px;
+    }
+
+    .policy-section:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+
+    .policy-section h2 {
+      font-size: clamp(1.65rem, 2.4vw, 2.05rem);
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 14px;
+      line-height: 1.25;
+    }
+
+    .policy-section p {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.78;
+      margin-bottom: 14px;
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 12px 0 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.7;
+    }
+
+    .policy-section li strong {
+      color: var(--text-dark);
+      font-weight: 600;
+    }
+
+    .policy-link {
+      color: var(--brand-orange);
+      border-bottom: 1px solid rgba(226, 125, 25, 0.35);
+      padding-bottom: 1px;
+    }
+
+    .policy-link:hover {
+      color: var(--brand-lavender-deep);
+      border-bottom-color: var(--brand-lavender-deep);
+    }
+
+    .cookie-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.92rem;
+    }
+
+    .cookie-table th,
+    .cookie-table td {
+      text-align: left;
+      padding: 12px 14px;
+      border: 1px solid var(--line-lavender);
+    }
+
+    .cookie-table th {
+      font-family: var(--font-accent);
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      background: var(--bg-surface-elevated);
+      color: var(--text-dark);
+    }
+
+    .cookie-table td {
+      color: var(--text-muted);
+    }
+
+    /* -------------------- FOOTER -------------------- */
+    footer {
+      background: #161119;
+      color: #FFFFFF;
+      padding: 64px 30px;
+      text-align: center;
+      border-top: 2px solid var(--brand-lavender-deep);
+      position: relative;
+    }
+
+    .footer-socials {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    footer a[aria-label="Instagram"],
+    footer a[aria-label="LinkedIn"] {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      border: 1px solid rgba(199, 174, 214, 0.35);
+      color: #FFFFFF;
+      transition: all 0.4s var(--ease-luxury);
+    }
+
+    footer a[aria-label="Instagram"]:hover {
+      background: var(--gold-accent);
+      border-color: var(--gold-accent);
+      transform: translateY(-3px) scale(1.08);
+      box-shadow: 0 10px 25px rgba(226, 125, 25, 0.38);
+    }
+
+    footer a[aria-label="LinkedIn"]:hover {
+      background: var(--brand-lavender-deep);
+      border-color: var(--brand-lavender-deep);
+      transform: translateY(-3px) scale(1.08);
+      box-shadow: 0 10px 25px rgba(158, 126, 179, 0.36);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      margin-bottom: 16px;
+      font-family: var(--font-accent);
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .footer-links a:hover {
+      color: var(--brand-orange);
+    }
+
+    footer p {
+      font-family: var(--font-accent);
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      opacity: 0.65;
+      color: #FFFFFF;
+    }
+
+    /* -------------------- FLOATING ACTIONS -------------------- */
+    .whatsapp {
+      position: fixed;
+      bottom: 22px;
+      right: 20px;
+      background: #25D366;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1001;
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.32);
+      transition: bottom 0.45s var(--ease-luxury), transform 0.4s var(--ease-bounce), box-shadow 0.4s ease;
+    }
+
+    .whatsapp.shifted {
+      bottom: 80px;
+    }
+
+    .whatsapp:hover {
+      transform: scale(1.08) translateY(-2px);
+      box-shadow: 0 14px 28px rgba(37, 211, 102, 0.42);
+    }
+
+    .scroll-to-top {
+      position: fixed;
+      bottom: 22px;
+      right: 20px;
+      background-color: var(--text-dark);
+      color: #FFFFFF;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid var(--brand-lavender);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      cursor: pointer;
+      z-index: 1000;
+      box-shadow: 0 8px 22px rgba(26, 23, 21, 0.22);
+      visibility: hidden;
+      opacity: 0;
+      transition: all 0.4s var(--ease-luxury);
+    }
+
+    .scroll-to-top.visible {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .scroll-to-top:hover {
+      background-color: var(--gold-accent);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px var(--gold-glow);
+    }
+
+    @media (max-width: 900px) {
+      .policy-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .policy-toc {
+        position: static;
+      }
+      .policy-card {
+        padding: 32px 24px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 20px;
+      }
+      nav {
+        padding: 14px 24px;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(250, 248, 251, 0.98);
+        flex-direction: column;
+        padding: 24px;
+        gap: 18px;
+        border-bottom: 1px solid var(--line-subtle);
+      }
+      .nav-links.active {
+        display: flex;
+      }
+      .policy-hero {
+        padding: 120px 20px 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav id="main-nav">
+    <div class="logo-container">
+      <a href="index.html"><img src="assets/images/logo/logo.png" alt="FLERA Experiences Logo"></a>
+    </div>
+    <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#process">Process</a>
+      <a href="index.html#portfolio">Portfolio</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="policy-hero">
+    <div class="container">
+      <span class="eyebrow">Legal &amp; Data Protection</span>
+      <h1>Privacy Policy</h1>
+      <p class="policy-meta">Effective Date: November 2026 &bull; Website: <a href="https://flera.in" class="policy-link">https://flera.in</a></p>
+    </div>
+  </header>
+
+  <main class="policy-main">
+    <div class="container policy-layout">
+      <aside class="policy-toc" aria-label="Privacy policy sections">
+        <h3>Contents</h3>
+        <ul>
+          <li><a href="#who-we-are">1. Who We Are</a></li>
+          <li><a href="#information-we-collect">2. Information We Collect</a></li>
+          <li><a href="#media">3. Media &amp; Event Galleries</a></li>
+          <li><a href="#cookies">4. Cookies &amp; Analytics</a></li>
+          <li><a href="#embedded-content">5. Embedded Content &amp; External Links</a></li>
+          <li><a href="#data-sharing">6. Who We Share Your Data With</a></li>
+          <li><a href="#data-retention">7. How Long We Retain Your Data</a></li>
+          <li><a href="#your-rights">8. What Rights You Have Over Your Data</a></li>
+          <li><a href="#where-we-send-data">9. Where We Send Your Data</a></li>
+          <li><a href="#contact-privacy">10. Contact Us</a></li>
+        </ul>
+      </aside>
+
+      <article class="policy-card">
+        <section class="policy-section" id="who-we-are">
+          <h2>1. Who We Are</h2>
+          <p>FLERA Experiences (“FLERA,” “we,” “our,” or “us”) is an event design, styling, and management company based in Hyderabad, Telangana, India. Our official website address is <a href="https://flera.in" class="policy-link">https://flera.in</a>.</p>
+          <p>We respect your privacy and are committed to safeguarding any personal information you share with us while exploring our website, submitting an event inquiry, or communicating with our team.</p>
+        </section>
+
+        <section class="policy-section" id="information-we-collect">
+          <h2>2. Information We Collect</h2>
+          <p>When you submit an inquiry through our contact form or reach out to us directly via email, phone, or WhatsApp, we collect the information you voluntarily provide, including:</p>
+          <ul>
+            <li><strong>Contact Details:</strong> Your full name, phone number, and email address.</li>
+            <li><strong>Event Details:</strong> Preferred event type (such as Wedding, Corporate, Traditional, Sangeeth/Haldi, or Parties), preferred event date, venue preferences, guest count, and custom expectations shared in your message.</li>
+            <li><strong>Technical &amp; Security Metadata:</strong> Basic browser user-agent details, device type, and automated anti-spam validation signals used to protect our inquiry forms from fraudulent or bot submissions.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="media">
+          <h2>3. Media &amp; Event Galleries</h2>
+          <p>All portfolio photographs, decor concepts, and visual assets displayed on <a href="https://flera.in" class="policy-link">flera.in</a> are curated by FLERA Experiences with client consent and stripped of sensitive embedded location metadata (EXIF GPS) prior to publication.</p>
+          <p>If you share reference images, venue blueprints, or mood boards with our team during event planning, please avoid including sensitive personal metadata unless required for venue coordination.</p>
+        </section>
+
+        <section class="policy-section" id="cookies">
+          <h2>4. Cookies &amp; Analytics</h2>
+          <p>We use lightweight cookies and browser storage technologies to ensure smooth site performance, remember your preferences, and understand how visitors interact with our pages so we can improve your browsing experience.</p>
+          <table class="cookie-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Necessary</strong></td>
+                <td>Essential for core website navigation, form security, and mobile menu accessibility. These do not store personally identifiable information.</td>
+              </tr>
+              <tr>
+                <td><strong>Functional</strong></td>
+                <td>Supports smooth interactions such as pre-selecting your preferred event category when navigating to the inquiry form and connecting via WhatsApp or social links.</td>
+              </tr>
+              <tr>
+                <td><strong>Analytics &amp; Performance</strong></td>
+                <td>We use Google Analytics 4 (GA4) to understand aggregate visitor metrics such as page views, session duration, and traffic sources so we can optimize page load speed and design.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>You can control, restrict, or clear cookies at any time through your browser settings.</p>
+        </section>
+
+        <section class="policy-section" id="embedded-content">
+          <h2>5. Embedded Content &amp; External Links</h2>
+          <p>Our website includes links and integrations connecting to third-party platforms such as WhatsApp, Instagram (<a href="https://www.instagram.com/flera.xp/" target="_blank" rel="noopener noreferrer" class="policy-link">@flera.xp</a>), LinkedIn, and Google Fonts.</p>
+          <p>Interacting with external links or third-party services behaves in the same manner as visiting those websites directly. These external platforms may collect data, use cookies, or monitor your interaction according to their respective privacy policies.</p>
+        </section>
+
+        <section class="policy-section" id="data-sharing">
+          <h2>6. Who We Share Your Data With</h2>
+          <p>We do not sell, rent, or trade your personal information to third parties. Your data is shared only when strictly necessary to respond to your inquiry or execute your event:</p>
+          <ul>
+            <li><strong>Communication &amp; Form Delivery Partners:</strong> Inquiry submissions from our website are securely routed to our internal team mailbox via EmailJS.</li>
+            <li><strong>Trusted Event Vendors &amp; Venues:</strong> With your authorization during active event planning, relevant event specifications (such as event date, venue, and hospitality requirements) may be shared with floral artisans, venue managers, or logistics partners solely to fulfill your celebration.</li>
+            <li><strong>Legal Compliance:</strong> If required by applicable Indian law or lawful government request.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="data-retention">
+          <h2>7. How Long We Retain Your Data</h2>
+          <p>If you submit an event inquiry through our website, we retain your contact details and project notes for as long as necessary to provide consultation, prepare proposals, and coordinate your celebration, as well as for reasonable administrative and accounting record-keeping.</p>
+          <p>If an inquiry does not proceed to an active booking, you may request deletion of your contact records at any time.</p>
+        </section>
+
+        <section class="policy-section" id="your-rights">
+          <h2>8. What Rights You Have Over Your Data</h2>
+          <p>In accordance with applicable data protection principles, including India’s Digital Personal Data Protection Act (DPDP Act), you have the right to:</p>
+          <ul>
+            <li><strong>Access &amp; Export:</strong> Request a copy of the personal data we hold about you from your inquiries or consultations.</li>
+            <li><strong>Correction:</strong> Request updates or corrections to inaccurate contact or event details.</li>
+            <li><strong>Erasure:</strong> Request that we delete your personal data from our records, except where retention is required for legal, tax, or contractual compliance.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="where-we-send-data">
+          <h2>9. Where We Send Your Data</h2>
+          <p>Visitor inquiries submitted via our contact form are screened against automated spam traps and transmitted securely via encrypted HTTPS channels to our authorized email and communication tools, which may process data on servers located in India or internationally under standard industry security safeguards.</p>
+        </section>
+
+        <section class="policy-section" id="contact-privacy">
+          <h2>10. Contact Us</h2>
+          <p>If you have any questions about this Privacy Policy, wish to update your preferences, or would like to exercise your data rights, please contact our team:</p>
+          <ul>
+            <li><strong>Brand:</strong> FLERA Experiences</li>
+            <li><strong>Email:</strong> <a href="mailto:hello@flera.in" class="policy-link">hello@flera.in</a></li>
+            <li><strong>Phone / WhatsApp:</strong> <a href="tel:+917075387765" class="policy-link">+91 70753 87765</a></li>
+            <li><strong>Location:</strong> Hyderabad, Telangana, India</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/flera.xp/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.282.11-.705.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/company/flera-experiences/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+          </svg>
+        </a>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+      <p>&copy; 2026 FLERA | We Curate Experiences</p>
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send/?phone=917075387765&text=Hi+Flera%2C+I+would+like+to+plan+an+event.&type=phone_number&app_absent=0" class="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with FLERA on WhatsApp">
+    <img src="assets/images/icons/whatsapp.png" style="width: 30px;" alt="WhatsApp">
+  </a>
+
+  <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+    &#8593;
+  </button>
+
+  <script>
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    const scrollTopBtn = document.getElementById('scrollToTop');
+    const whatsappBtn = document.querySelector('.whatsapp');
+
+    if (mobileMenu) {
+      mobileMenu.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('active');
+        mobileMenu.setAttribute('aria-expanded', isOpen);
+      });
+    }
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (navLinks && navLinks.classList.contains('active')) {
+          navLinks.classList.remove('active');
+          if (mobileMenu) mobileMenu.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 120) {
+        scrollTopBtn.classList.add('visible');
+        if (whatsappBtn) whatsappBtn.classList.add('shifted');
+      } else {
+        scrollTopBtn.classList.remove('visible');
+        if (whatsappBtn) whatsappBtn.classList.remove('shifted');
+      }
+    }, { passive: true });
+
+    if (scrollTopBtn) {
+      scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+  </script>
+</body>
+</html>
