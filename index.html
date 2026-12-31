@@ -2357,20 +2357,24 @@
       }
     }
 
-    const retrospectiveTrack = document.getElementById('retrospectiveTrack');
+        const retrospectiveTrack = document.getElementById('retrospectiveTrack');
     if (retrospectiveTrack) {
       const reelList = [...portfolioItemsData, ...portfolioItemsData];
       reelList.forEach((frame, i) => {
         const originalIdx = i % portfolioItemsData.length;
         const el = document.createElement('div');
         el.className = 'retrospective-frame';
+        const isFirstBatch = i < 6;
+        const loadingAttr = isFirstBatch ? 'eager' : 'lazy';
+        const priorityAttr = i < 3 ? 'fetchpriority="high"' : '';
         el.innerHTML = `
-          <img src="assets/images/portfolio/${encodeURIComponent(frame.file)}" alt="FLERA Curated Setup" loading="lazy">
+          <img src="assets/images/portfolio/${encodeURIComponent(frame.file)}" alt="FLERA Curated Setup" loading="${loadingAttr}" decoding="async" ${priorityAttr}>
         `;
         el.addEventListener('click', () => openLightbox(originalIdx));
         retrospectiveTrack.appendChild(el);
       });
     }
+
 
 
 
