@@ -1,0 +1,2658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FLERA Experiences - Not just Events. Experiences where laughter, stories and joy feel like home.">
+  <title>FLERA Experiences</title>
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  
+  <!-- High-Fashion Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Syne:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- EmailJS SDK Integration -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    (function() {
+      emailjs.init("2gO_iYkjfOOC-QB8Y");
+    })();
+  </script>
+
+  <style>
+    /* -------------------- ATELIER DESIGN TOKENS -------------------- */
+    :root {
+      --bg-cream: #FAF8FB;
+      --bg-surface: #FFFFFF;
+      --bg-surface-elevated: #F4EEF7;
+      --bg-lavender-tint: #EFE6F4;
+      --text-dark: #1E1721;
+      --text-muted: #584E5C;
+      --text-subtle: #877B8C;
+      --brand-orange: #E27D19;
+      --brand-orange-deep: #C4660E;
+      --brand-orange-glow: rgba(226, 125, 25, 0.25);
+      --brand-lavender: #C7AED6;
+      --brand-lavender-deep: #9E7EB3;
+      --brand-lavender-soft: rgba(199, 174, 214, 0.22);
+      --brand-olive: #8F9D38;
+      --gold-accent: var(--brand-orange);
+      --gold-glow: var(--brand-orange-glow);
+      --gold-deep: var(--brand-orange-deep);
+      --lilac-accent: var(--brand-lavender);
+      --lilac-soft: var(--brand-lavender-soft);
+      --olive-accent: var(--brand-olive);
+      --line-subtle: rgba(30, 23, 33, 0.08);
+      --line-lavender: rgba(199, 174, 214, 0.48);
+      --line-accent: rgba(226, 125, 25, 0.42);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-accent: 'Syne', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --ease-luxury: cubic-bezier(0.19, 1, 0.22, 1);
+      --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.72;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      background-image: 
+        radial-gradient(circle at 12% 8%, rgba(226, 125, 25, 0.055) 0%, transparent 45%),
+        radial-gradient(circle at 88% 72%, rgba(199, 174, 214, 0.2) 0%, transparent 52%),
+        radial-gradient(circle at 50% 45%, rgba(143, 157, 56, 0.03) 0%, transparent 55%),
+        radial-gradient(#dcd1e2 0.75px, transparent 0.75px);
+      background-size: 100% 100%, 100% 100%, 36px 36px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.4s var(--ease-luxury);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-heading);
+      letter-spacing: -0.015em;
+    }
+
+    section {
+      scroll-margin-top: 72px;
+    }
+
+    p {
+      font-size: clamp(0.96rem, 1.05vw, 1.08rem);
+      color: var(--text-muted);
+      line-height: 1.68;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 64px;
+    }
+
+    /* -------------------- SECTION HEADINGS & EYEBROWS -------------------- */
+    .section-header {
+      margin-bottom: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .eyebrow {
+      font-family: var(--font-accent);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-accent);
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.15rem, 3.5vw, 2.95rem);
+      font-weight: 600;
+      color: var(--text-dark);
+      position: relative;
+      display: inline-block;
+      line-height: 1.16;
+    }
+
+    .section-header p.section-subtitle {
+      max-width: 660px;
+      margin-top: 12px;
+      color: var(--text-muted);
+      font-size: clamp(0.95rem, 1.02vw, 1.04rem);
+      line-height: 1.62;
+    }
+
+    .section-header h2::after {
+      content: '';
+      display: block;
+      width: 52px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--brand-orange), var(--brand-lavender-deep));
+      margin: 12px auto 0;
+      border-radius: 2px;
+    }
+
+    /* -------------------- LUXURY BUTTONS -------------------- */
+    .btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 46px;
+      font-family: var(--font-accent);
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #FFFFFF;
+      background: var(--brand-orange);
+      border: 1px solid var(--brand-orange);
+      border-radius: 100px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: all 0.5s var(--ease-luxury);
+      z-index: 1;
+      box-shadow: 0 10px 28px var(--brand-orange-glow);
+    }
+
+    .btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--text-dark);
+      transform: translateY(100%);
+      transition: transform 0.5s var(--ease-luxury);
+      z-index: -1;
+      border-radius: 100px;
+    }
+
+    .btn:hover {
+      border-color: var(--text-dark);
+      color: #FFFFFF;
+      transform: translateY(-3px);
+      box-shadow: 0 16px 36px rgba(30, 23, 33, 0.22);
+    }
+
+    .btn:hover::before {
+      transform: translateY(0);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(8px);
+      color: var(--text-dark);
+      border: 1.5px solid var(--brand-lavender-deep);
+      box-shadow: 0 6px 20px rgba(199, 174, 214, 0.18);
+    }
+
+    .btn-outline::before {
+      background: var(--brand-lavender-deep);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--brand-lavender-deep);
+      color: #FFFFFF;
+      box-shadow: 0 14px 30px rgba(158, 126, 179, 0.28);
+    }
+
+    .btn-sm {
+      padding: 12px 26px;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+    }
+
+    /* -------------------- NAVIGATION -------------------- */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 2000;
+      transition: all 0.5s var(--ease-luxury);
+    }
+
+    nav.scrolled {
+      padding: 12px 50px;
+      background: rgba(250, 248, 251, 0.94);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--line-lavender);
+      box-shadow: 0 8px 32px rgba(30, 23, 33, 0.05);
+    }
+
+    .logo-container img {
+      height: 48px;
+      width: auto;
+      transition: transform 0.4s var(--ease-luxury);
+    }
+
+    nav.scrolled .logo-container img {
+      height: 40px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+    }
+
+    /* 23-Layers Inspired Kinetic Entrance & Vertical Rolling Link Hover */
+    nav {
+      animation: navEntrance 0.9s var(--ease-luxury) both;
+    }
+
+    @keyframes navEntrance {
+      from {
+        opacity: 0;
+        transform: translateY(-18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .logo-container a {
+      display: inline-block;
+    }
+
+    .logo-container a:hover img {
+      transform: scale(1.04);
+    }
+
+    .nav-links a:not(.btn) {
+      font-family: var(--font-accent);
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      position: relative;
+      padding: 6px 0;
+      opacity: 0.9;
+      display: inline-flex;
+      flex-direction: column;
+      overflow: hidden;
+      height: 1.9em;
+      line-height: 1.45;
+    }
+
+    .nav-links a:not(.btn) .nav-roll-inner {
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.45s var(--ease-luxury);
+    }
+
+    .nav-links a:not(.btn) .nav-roll-inner span {
+      display: block;
+      height: 1.45em;
+      line-height: 1.45em;
+    }
+
+    .nav-links a:not(.btn) .nav-roll-inner span.nav-roll-clone {
+      color: var(--brand-orange);
+    }
+
+    .nav-links a:not(.btn):hover .nav-roll-inner {
+      transform: translateY(-50%);
+    }
+
+    .nav-links a:not(.btn)::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: linear-gradient(90deg, var(--brand-orange), var(--brand-lavender-deep));
+      transition: width 0.4s var(--ease-luxury);
+    }
+
+    .nav-links a:not(.btn):hover,
+    .nav-links a:not(.btn).active {
+      opacity: 1;
+      color: var(--gold-accent);
+    }
+
+    .nav-links a:not(.btn):hover::after,
+    .nav-links a:not(.btn).active::after {
+      width: 100%;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: var(--text-dark);
+      line-height: 1;
+      padding: 4px;
+    }
+
+    /* -------------------- HERO (23-LAYERS KINETIC MOTION) -------------------- */
+    header {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 100px 24px 60px;
+      box-sizing: border-box;
+      overflow: hidden;
+      background-color: var(--bg-cream);
+    }
+
+    .hero-bg-layer {
+      position: absolute;
+      inset: -4%;
+      background: url('assets/images/branding/BG.webp') center center / cover no-repeat;
+      z-index: 0;
+      will-change: transform;
+      animation: heroKenBurns 22s ease-in-out infinite alternate;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes heroKenBurns {
+      0% {
+        scale: 1.02;
+        rotate: -0.4deg;
+      }
+      100% {
+        scale: 1.09;
+        rotate: 0.5deg;
+      }
+    }
+
+    .hero-ambient-orb {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 1;
+      filter: blur(55px);
+      opacity: 0.45;
+      will-change: transform;
+    }
+
+    .hero-orb-1 {
+      width: 340px;
+      height: 340px;
+      background: rgba(199, 174, 214, 0.42);
+      top: 12%;
+      left: 8%;
+      animation: orbFloatA 14s ease-in-out infinite alternate;
+    }
+
+    .hero-orb-2 {
+      width: 300px;
+      height: 300px;
+      background: rgba(226, 125, 25, 0.16);
+      bottom: 10%;
+      right: 10%;
+      animation: orbFloatB 16s ease-in-out infinite alternate;
+    }
+
+    @keyframes orbFloatA {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(38px, 28px) scale(1.12); }
+    }
+
+    @keyframes orbFloatB {
+      0% { transform: translate(0, 0) scale(1.08); }
+      100% { transform: translate(-34px, -24px) scale(0.95); }
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at center, rgba(255, 255, 255, 0.72) 0%, rgba(250, 248, 251, 0.36) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1080px;
+      text-align: center;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.5rem, 4.6vw, 3.85rem);
+      line-height: 1.18;
+      font-weight: 500;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+      max-width: 980px;
+      letter-spacing: -0.018em;
+    }
+
+    .hero-word-mask {
+      display: inline-block;
+      overflow: hidden;
+      vertical-align: bottom;
+      padding-bottom: 0.08em;
+      margin-bottom: -0.08em;
+    }
+
+    .hero-word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(108%) rotate(1.5deg);
+      animation: heroWordRise 0.95s var(--ease-luxury) forwards;
+      animation-delay: calc(0.12s + var(--word-i, 0) * 0.055s);
+      will-change: transform, opacity;
+    }
+
+    @keyframes heroWordRise {
+      to {
+        opacity: 1;
+        transform: translateY(0) rotate(0deg);
+      }
+    }
+
+    .hero-content p {
+      font-family: var(--font-heading);
+      font-size: clamp(1.3rem, 2vw, 1.75rem);
+      font-style: italic;
+      color: var(--gold-accent);
+      margin-bottom: 34px;
+      letter-spacing: 0.03em;
+      opacity: 0;
+      transform: translateY(22px);
+      animation: heroElementReveal 0.95s var(--ease-luxury) 0.85s forwards;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transform: translateY(24px);
+      animation: heroElementReveal 0.95s var(--ease-luxury) 1.05s forwards;
+    }
+
+    @keyframes heroElementReveal {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-bg-layer, .hero-ambient-orb, .hero-word, .hero-content p, .hero-cta-group, nav {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+    /* -------------------- ABOUT & TRUST METRICS -------------------- */
+    #about {
+      padding: clamp(56px, 7vh, 76px) 0;
+      position: relative;
+    }
+
+    .about-flex {
+      display: grid;
+      grid-template-columns: 0.92fr 1.18fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .about-image-wrapper {
+      position: relative;
+    }
+
+    .about-image-wrapper::before {
+      content: '';
+      position: absolute;
+      inset: -18px 18px 18px -18px;
+      border: 1.5px solid var(--lilac-accent);
+      background: var(--lilac-soft);
+      border-radius: 4px;
+      opacity: 0.85;
+      pointer-events: none;
+      z-index: 0;
+      transition: all 0.6s var(--ease-luxury);
+    }
+
+    .about-flex img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      border-radius: 4px;
+      box-shadow: 0 20px 50px rgba(26, 23, 21, 0.1);
+      transition: transform 0.6s var(--ease-luxury);
+    }
+
+    .about-image-wrapper:hover::before {
+      inset: -24px 24px 24px -24px;
+      opacity: 0.85;
+    }
+
+    .about-image-wrapper:hover img {
+      transform: translateY(-5px);
+    }
+
+    .about-text h2 {
+      font-size: clamp(2.15rem, 3.4vw, 2.85rem);
+      font-weight: 600;
+      margin-bottom: 18px;
+      text-align: left;
+      line-height: 1.18;
+    }
+
+    .about-text h2::after {
+      content: '';
+      display: block;
+      width: 56px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--brand-orange), var(--brand-lavender-deep));
+      margin-top: 14px;
+      border-radius: 2px;
+    }
+
+    .about-text p {
+      margin-bottom: 14px;
+    }
+
+    .about-text p:first-of-type {
+      font-family: var(--font-heading);
+      font-size: clamp(1.25rem, 1.65vw, 1.5rem);
+      line-height: 1.5;
+      color: var(--text-dark);
+      font-style: italic;
+      font-weight: 500;
+      border-left: 2px solid var(--gold-accent);
+      padding-left: 18px;
+      margin-bottom: 16px;
+    }
+
+    .about-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      margin-top: 32px;
+      padding: 28px 16px;
+      background: transparent;
+      border-top: 1px solid var(--line-lavender);
+      border-bottom: 1px solid var(--line-lavender);
+    }
+
+    .metric-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+      padding: 8px 14px;
+      position: relative;
+    }
+
+    .metric-item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 12%;
+      height: 76%;
+      width: 1px;
+      background: rgba(30, 23, 33, 0.25);
+    }
+
+    .metric-number {
+      font-family: var(--font-heading);
+      font-size: clamp(2.6rem, 3.8vw, 3.6rem);
+      font-weight: 400;
+      color: var(--text-dark);
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+      order: 1;
+    }
+
+    .metric-number .metric-suffix {
+      color: var(--text-dark);
+      font-weight: 400;
+      margin-left: 1px;
+    }
+
+    .metric-label {
+      font-family: var(--font-heading);
+      font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      text-transform: none;
+      color: var(--text-dark);
+      order: 2;
+    }
+
+    /* -------------------- SERVICES -------------------- */
+    #services {
+      padding: clamp(56px, 7vh, 76px) 0;
+      background: var(--bg-surface-elevated);
+      border-top: 1px solid var(--line-lavender);
+      border-bottom: 1px solid var(--line-lavender);
+      position: relative;
+    }
+
+    .services-grid {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--line-subtle);
+      max-width: 1080px;
+      margin: 0 auto;
+      counter-reset: service-num;
+    }
+
+    .service-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 56px 1.2fr 2.2fr;
+      align-items: center;
+      padding: 20px 20px;
+      border-bottom: 1px solid var(--line-subtle);
+      transition: all 0.5s var(--ease-luxury);
+      background: transparent;
+      cursor: default;
+    }
+
+    .service-card::before {
+      counter-increment: service-num;
+      content: "-0" counter(service-num) "-";
+      font-family: var(--font-accent);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-subtle);
+      letter-spacing: 0.1em;
+      transition: color 0.4s ease;
+    }
+
+    .service-card h3 {
+      font-size: clamp(1.38rem, 1.8vw, 1.72rem);
+      font-weight: 600;
+      color: var(--text-dark);
+      transition: transform 0.4s var(--ease-luxury), color 0.4s ease;
+    }
+
+    .service-card p {
+      margin: 0;
+      transition: color 0.4s ease;
+    }
+
+    .service-card:hover {
+      background: var(--bg-surface);
+      padding-left: 36px;
+      box-shadow: 0 12px 36px rgba(158, 126, 179, 0.12);
+      border-color: var(--line-accent);
+      border-left: 3px solid var(--brand-orange);
+    }
+
+    .service-card:hover::before {
+      color: var(--gold-accent);
+    }
+
+    .service-card:hover h3 {
+      color: var(--gold-accent);
+      transform: translateX(6px);
+    }
+
+    .service-card:hover p {
+      color: var(--text-dark);
+    }
+
+    /* -------------------- PROCESS -------------------- */
+    #process {
+      padding: clamp(56px, 7vh, 76px) 0;
+      position: relative;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .process-step {
+      background: var(--bg-surface);
+      border: 1px solid var(--line-lavender);
+      border-radius: 4px;
+      padding: 28px 24px;
+      position: relative;
+      transition: all 0.5s var(--ease-luxury);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .process-step::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--brand-orange), var(--brand-lavender-deep));
+      transition: width 0.5s var(--ease-luxury);
+    }
+
+    .process-step:hover {
+      transform: translateY(-6px);
+      border-color: var(--line-accent);
+      box-shadow: 0 18px 42px rgba(26, 23, 21, 0.06);
+    }
+
+    .process-step:hover::before {
+      width: 100%;
+    }
+
+    .process-num {
+      font-family: var(--font-accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--gold-accent);
+      margin-bottom: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .process-num::after {
+      content: '';
+      width: 28px;
+      height: 1px;
+      background: var(--line-accent);
+    }
+
+    .process-step h3 {
+      font-size: clamp(1.38rem, 1.7vw, 1.68rem);
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+      line-height: 1.24;
+    }
+
+    .process-step p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      line-height: 1.62;
+    }
+
+    /* -------------------- OCCASIONS -------------------- */
+    #categories {
+      padding: clamp(56px, 7vh, 76px) 0;
+      background: var(--bg-surface-elevated);
+      border-top: 1px solid var(--line-lavender);
+      border-bottom: 1px solid var(--line-lavender);
+      position: relative;
+    }
+
+    .categories-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .category-card {
+      font-family: var(--font-heading);
+      font-size: clamp(1.35rem, 1.75vw, 1.65rem);
+      font-weight: 500;
+      font-style: italic;
+      color: var(--text-dark);
+      background: var(--bg-surface);
+      padding: 16px 34px;
+      border-radius: 100px;
+      border: 1px solid var(--line-lavender);
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(158, 126, 179, 0.08);
+      transition: all 0.5s var(--ease-luxury);
+    }
+
+    .category-card::before {
+      content: '✦';
+      font-size: 1.05rem;
+      color: var(--gold-accent);
+      font-style: normal;
+      transition: transform 0.5s var(--ease-luxury);
+    }
+
+    .category-card:hover {
+      background: var(--brand-orange);
+      color: #FFFFFF;
+      border-color: var(--brand-orange);
+      transform: translateY(-4px) scale(1.02);
+      box-shadow: 0 16px 36px var(--brand-orange-glow);
+    }
+
+    .category-card:hover::before {
+      color: #FFFFFF;
+      transform: rotate(180deg) scale(1.2);
+    }
+
+    /* -------------------- PORTFOLIO -------------------- */
+    #portfolio {
+      padding: clamp(56px, 7vh, 76px) 0;
+      position: relative;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 20px;
+    }
+
+    .portfolio-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 4px;
+      background: #EDE6F1;
+      box-shadow: 0 14px 36px rgba(26, 23, 21, 0.05);
+      transition: all 0.6s var(--ease-luxury);
+      border: 1px solid var(--line-lavender);
+    }
+
+    .portfolio-item:nth-child(1) { grid-column: span 7; height: 310px; }
+    .portfolio-item:nth-child(2) { grid-column: span 5; height: 310px; }
+    .portfolio-item:nth-child(3) { grid-column: span 4; height: 250px; }
+    .portfolio-item:nth-child(4) { grid-column: span 4; height: 250px; }
+    .portfolio-item:nth-child(5) { grid-column: span 4; height: 250px; }
+
+    .portfolio-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s var(--ease-luxury), filter 0.5s ease;
+      filter: saturate(0.96);
+    }
+
+    .portfolio-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 50px rgba(26, 23, 21, 0.12);
+      border-color: var(--line-accent);
+    }
+
+    .portfolio-item:hover img {
+      transform: scale(1.06);
+      filter: saturate(1.08);
+    }
+
+    /* -------------------- TESTIMONIAL (NEW SECTION) -------------------- */
+    #testimonial {
+      padding: clamp(56px, 7vh, 76px) 0;
+      background: var(--bg-surface-elevated);
+      border-top: 1px solid var(--line-lavender);
+      border-bottom: 1px solid var(--line-lavender);
+      position: relative;
+    }
+
+    .testimonial-box {
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    .quote-mark {
+      font-family: var(--font-heading);
+      font-size: 4.5rem;
+      line-height: 0.6;
+      color: var(--gold-accent);
+      opacity: 0.65;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    .testimonial-quote {
+      font-family: var(--font-heading);
+      font-size: clamp(1.55rem, 2.4vw, 2.15rem);
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.45;
+      color: var(--text-dark);
+      margin-bottom: 22px;
+    }
+
+    .testimonial-author {
+      font-family: var(--font-accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-accent);
+    }
+
+    /* -------------------- CONTACT -------------------- */
+    #contact {
+      padding: clamp(56px, 7vh, 76px) 0;
+      position: relative;
+    }
+
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 0.92fr 1.38fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .contact-info {
+      position: sticky;
+      top: 96px;
+    }
+
+    .contact-info h3 {
+      font-size: clamp(2.1rem, 3.4vw, 2.75rem);
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 16px;
+      line-height: 1.18;
+    }
+
+    .contact-info h3::after {
+      content: '';
+      display: block;
+      width: 56px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--brand-orange), var(--brand-lavender-deep));
+      margin-top: 14px;
+      border-radius: 2px;
+    }
+
+    .contact-info p {
+      margin-bottom: 16px;
+    }
+
+    .contact-info strong {
+      font-family: var(--font-accent);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      font-weight: 700;
+      display: inline-block;
+      margin-right: 8px;
+    }
+
+    .contact-form-container {
+      background: var(--bg-surface);
+      padding: 34px 38px;
+      border-radius: 4px;
+      border: 1px solid var(--line-lavender);
+      box-shadow: 0 20px 50px rgba(158, 126, 179, 0.1);
+      position: relative;
+    }
+
+    .contact-form-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--brand-orange), var(--brand-lavender));
+    }
+
+    .contact-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px 20px;
+    }
+
+    .hp-field {
+      display: none;
+      visibility: hidden;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .form-group.full-width {
+      grid-column: span 2;
+    }
+
+    .form-group label {
+      font-family: var(--font-accent);
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-dark);
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      padding: 12px 15px;
+      background: var(--bg-cream);
+      border: 1px solid var(--line-subtle);
+      border-radius: 2px;
+      font-family: var(--font-body);
+      font-size: 0.94rem;
+      color: var(--text-dark);
+      transition: all 0.35s var(--ease-luxury);
+      width: 100%;
+    }
+
+    .contact-form input:focus,
+    .contact-form select:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      background: #FFFFFF;
+      border-color: var(--gold-accent);
+      box-shadow: 0 0 0 3px var(--gold-glow);
+    }
+
+    #formStatus {
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      border-radius: 2px;
+      display: none;
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* -------------------- FOOTER -------------------- */
+    footer {
+      background: #161119;
+      color: #FFFFFF;
+      padding: 70px 30px;
+      text-align: center;
+      border-top: 2px solid var(--brand-lavender-deep);
+      position: relative;
+    }
+
+    .footer-socials {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    footer a[aria-label="Instagram"],
+    footer a[aria-label="LinkedIn"] {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      border: 1px solid rgba(199, 174, 214, 0.35);
+      color: #FFFFFF;
+      transition: all 0.4s var(--ease-luxury);
+    }
+
+    footer a[aria-label="Instagram"]:hover {
+      background: var(--gold-accent);
+      border-color: var(--gold-accent);
+      transform: translateY(-3px) scale(1.08);
+      box-shadow: 0 10px 25px rgba(226, 125, 25, 0.38);
+    }
+
+    footer a[aria-label="LinkedIn"]:hover {
+      background: var(--brand-lavender-deep);
+      border-color: var(--brand-lavender-deep);
+      transform: translateY(-3px) scale(1.08);
+      box-shadow: 0 10px 25px rgba(158, 126, 179, 0.36);
+    }
+
+    .footer-policy-link {
+      display: inline-block;
+      margin-top: 12px;
+      font-family: var(--font-accent);
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+      border-bottom: 1px solid rgba(199, 174, 214, 0.3);
+      padding-bottom: 2px;
+      transition: all 0.35s var(--ease-luxury);
+    }
+
+    .footer-policy-link:hover {
+      color: var(--brand-orange);
+      border-bottom-color: var(--brand-orange);
+    }
+
+    footer p {
+      font-family: var(--font-accent);
+      font-size: 0.8rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      opacity: 0.65;
+      color: #FFFFFF;
+    }
+
+    /* -------------------- FLOATING ACTIONS -------------------- */
+    .whatsapp {
+      position: fixed;
+      bottom: 22px;
+      right: 20px;
+      background: #25D366;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1001;
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.32);
+      transition: bottom 0.45s var(--ease-luxury), transform 0.4s var(--ease-bounce), box-shadow 0.4s ease;
+    }
+
+    .whatsapp.shifted {
+      bottom: 80px;
+    }
+
+    .whatsapp:hover {
+      transform: scale(1.08) translateY(-2px);
+      box-shadow: 0 14px 28px rgba(37, 211, 102, 0.42);
+    }
+
+    .scroll-to-top {
+      position: fixed;
+      bottom: 22px;
+      right: 20px;
+      background-color: var(--text-dark);
+      color: #FFFFFF;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid var(--brand-lavender);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      cursor: pointer;
+      z-index: 1000;
+      box-shadow: 0 8px 22px rgba(26, 23, 21, 0.22);
+      visibility: hidden;
+      opacity: 0;
+      transition: all 0.4s var(--ease-luxury);
+    }
+
+    .scroll-to-top.visible {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .scroll-to-top:hover {
+      background-color: var(--gold-accent);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px var(--gold-glow);
+    }
+
+    /* -------------------- FADE ANIMATIONS -------------------- */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.9s var(--ease-luxury), transform 0.9s var(--ease-luxury);
+      will-change: opacity, transform;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+
+    /* -------------------- PORTFOLIO FILTER & LIGHTBOX -------------------- */
+    .portfolio-filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .filter-btn {
+      font-family: var(--font-accent);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 11px 24px;
+      border-radius: 100px;
+      border: 1px solid var(--line-lavender);
+      background: var(--bg-surface);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.35s var(--ease-luxury);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--brand-orange);
+      border-color: var(--brand-orange);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px var(--brand-orange-glow);
+    }
+
+    .portfolio-retrospective {
+      margin-bottom: 0;
+      padding: 28px 28px 30px;
+      background: var(--bg-surface);
+      border: 1px solid var(--line-lavender);
+      border-radius: 6px;
+      box-shadow: 0 14px 38px rgba(158, 126, 179, 0.1);
+      overflow: hidden;
+    }
+
+    .retrospective-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .retrospective-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.35rem, 2vw, 1.8rem);
+      font-weight: 500;
+      font-style: italic;
+      color: var(--text-dark);
+    }
+
+    .retrospective-hint {
+      font-family: var(--font-accent);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-subtle);
+    }
+
+    .retrospective-track-wrap {
+      overflow: hidden;
+      position: relative;
+      mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+    }
+
+    .retrospective-track {
+      display: flex;
+      gap: 24px;
+      width: max-content;
+      animation: pentagramMarquee 110s linear infinite;
+      will-change: transform;
+    }
+
+    .portfolio-retrospective:hover .retrospective-track {
+      animation-play-state: paused;
+    }
+
+    .portfolio-cta-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: 28px;
+    }
+
+    /* Full Gallery Overlay Modal */
+    .full-gallery-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 2900;
+      background: rgba(250, 248, 251, 0.98);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      display: none;
+      flex-direction: column;
+      overflow-y: auto;
+      padding: 88px 40px 56px;
+    }
+
+    .full-gallery-modal.open {
+      display: flex;
+    }
+
+    .full-gallery-header {
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid var(--line-lavender);
+      padding-bottom: 16px;
+    }
+
+    .full-gallery-header h3 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .full-gallery-close {
+      position: fixed;
+      top: 22px;
+      right: 28px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid var(--brand-lavender-deep);
+      background: var(--bg-surface);
+      color: var(--text-dark);
+      font-size: 1.5rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2950;
+      box-shadow: 0 8px 22px rgba(30, 23, 33, 0.12);
+      transition: all 0.3s ease;
+    }
+
+    .full-gallery-close:hover {
+      background: var(--brand-orange);
+      border-color: var(--brand-orange);
+      color: #FFFFFF;
+    }
+
+    .full-gallery-grid {
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .full-gallery-item {
+      position: relative;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--line-lavender);
+      background: #EDE6F1;
+      aspect-ratio: 4 / 5;
+      cursor: zoom-in;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: transform 0.45s var(--ease-luxury), box-shadow 0.45s var(--ease-luxury), border-color 0.35s ease;
+    }
+
+    .full-gallery-item:hover {
+      transform: translateY(-4px);
+      border-color: var(--brand-orange);
+      box-shadow: 0 16px 32px rgba(30, 23, 33, 0.14);
+    }
+
+    .full-gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      -webkit-user-drag: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    /* Transparent shield to deter right-click / drag / save on portfolio images */
+    .img-shield {
+      position: relative;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .img-shield::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      background: transparent;
+    }
+
+    .retrospective-frame img,
+    .lightbox-inner img {
+      pointer-events: none;
+      -webkit-user-drag: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    @media (max-width: 1024px) {
+      .full-gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .full-gallery-modal {
+        padding: 76px 18px 40px;
+      }
+      .full-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .full-gallery-close {
+        top: 16px;
+        right: 16px;
+        width: 42px;
+        height: 42px;
+      }
+    }
+
+    @keyframes pentagramMarquee {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    .retrospective-frame {
+      position: relative;
+      width: 340px;
+      height: 410px;
+      flex: 0 0 auto;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--line-lavender);
+      background: #EDE6F1;
+      cursor: zoom-in;
+      transition: transform 0.55s var(--ease-luxury), box-shadow 0.55s var(--ease-luxury), border-color 0.4s ease;
+    }
+
+    @media (max-width: 768px) {
+      .retrospective-frame {
+        width: 260px;
+        height: 320px;
+      }
+    }
+
+    .retrospective-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.85s var(--ease-luxury);
+    }
+
+    .retrospective-frame:hover {
+      transform: translateY(-6px) scale(1.02);
+      border-color: var(--brand-orange);
+      box-shadow: 0 18px 36px rgba(30, 23, 33, 0.16);
+    }
+
+    .retrospective-frame:hover img {
+      transform: scale(1.08);
+    }
+
+    .portfolio-item {
+      cursor: zoom-in;
+    }
+
+    .portfolio-item.hidden-item {
+      display: none;
+    }
+
+    .portfolio-item img.portfolio-slide-img {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.9s var(--ease-luxury), transform 1.2s var(--ease-luxury), filter 0.5s ease;
+      pointer-events: none;
+    }
+
+    .portfolio-item img.portfolio-slide-img.is-active {
+      position: relative;
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .portfolio-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(to top, rgba(22, 17, 25, 0.82) 0%, rgba(22, 17, 25, 0.15) 48%, transparent 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 26px 28px;
+      opacity: 0;
+      transition: opacity 0.45s var(--ease-luxury);
+    }
+
+    .portfolio-item:hover .portfolio-overlay {
+      opacity: 1;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .retrospective-track {
+        animation: none !important;
+      }
+    }
+
+    .portfolio-tag {
+      font-family: var(--font-accent);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--brand-lavender);
+      margin-bottom: 6px;
+    }
+
+    .portfolio-caption {
+      font-family: var(--font-heading);
+      font-size: 1.45rem;
+      font-weight: 500;
+      color: #FFFFFF;
+      line-height: 1.25;
+    }
+
+    /* When filtered, uniform grid cards look clean */
+    .portfolio-grid.filtered .portfolio-item {
+      grid-column: span 4 !important;
+      height: 290px !important;
+    }
+
+    .lightbox-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(22, 17, 25, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      z-index: 3000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+    }
+
+    .lightbox-modal.open {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: 960px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .lightbox-inner img {
+      max-height: 76vh;
+      width: auto;
+      margin: 0 auto;
+      border-radius: 4px;
+      border: 1px solid var(--brand-lavender-deep);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+    }
+
+    .lightbox-meta {
+      margin-top: 18px;
+      color: #FFFFFF;
+    }
+
+    .lightbox-meta span {
+      display: block;
+      font-family: var(--font-accent);
+      font-size: 0.74rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--brand-orange);
+      margin-bottom: 6px;
+    }
+
+    .lightbox-meta p {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-style: italic;
+      color: #FFFFFF;
+    }
+
+    .lightbox-close,
+    .lightbox-nav {
+      position: fixed;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(199, 174, 214, 0.45);
+      color: #FFFFFF;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      font-size: 1.4rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+
+    .lightbox-close {
+      top: 26px;
+      right: 30px;
+    }
+
+    .lightbox-prev {
+      left: 26px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .lightbox-next {
+      right: 26px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .lightbox-close:hover,
+    .lightbox-nav:hover {
+      background: var(--brand-orange);
+      border-color: var(--brand-orange);
+    }
+
+    /* -------------------- TESTIMONIAL CONTROLS -------------------- */
+    .testimonial-slide {
+      display: none;
+      animation: fadeSlide 0.6s var(--ease-luxury);
+    }
+
+    .testimonial-slide.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .testimonial-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .testimonial-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1px solid var(--brand-lavender-deep);
+      background: transparent;
+      cursor: pointer;
+      padding: 0;
+      transition: all 0.35s ease;
+    }
+
+    .testimonial-dot.active {
+      width: 28px;
+      border-radius: 100px;
+      background: var(--brand-orange);
+      border-color: var(--brand-orange);
+    }
+
+    /* -------------------- CONTACT DIRECT LINKS & FOOTER -------------------- */
+    .contact-direct-link {
+      color: var(--text-dark);
+      border-bottom: 1px solid var(--line-lavender);
+      padding-bottom: 2px;
+    }
+
+    .contact-direct-link:hover {
+      color: var(--brand-orange);
+      border-bottom-color: var(--brand-orange);
+    }
+
+    /* -------------------- RESPONSIVE DESIGN -------------------- */
+    @media (max-width: 1024px) {
+      .about-metrics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+      .metric-item:nth-child(odd)::after {
+        display: block;
+      }
+      .metric-item:nth-child(even)::after {
+        display: none;
+      }
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .service-card {
+        grid-template-columns: 50px 1fr;
+        gap: 14px;
+      }
+      .service-card p {
+        grid-column: 2 / span 1;
+      }
+      .portfolio-item:nth-child(1),
+      .portfolio-item:nth-child(2) {
+        grid-column: span 6;
+        height: 380px;
+      }
+      .portfolio-item:nth-child(3),
+      .portfolio-item:nth-child(4) {
+        grid-column: span 6;
+        height: 340px;
+      }
+      .portfolio-item:nth-child(5) {
+        grid-column: 3 / span 8;
+        height: 340px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 22px;
+      }
+      section {
+        scroll-margin-top: 64px;
+      }
+      nav {
+        padding: 18px 24px;
+      }
+      nav.scrolled {
+        padding: 14px 24px;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(250, 248, 251, 0.98);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        flex-direction: column;
+        padding: 28px 24px;
+        gap: 20px;
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+        border-bottom: 1px solid var(--line-subtle);
+      }
+      .nav-links.active {
+        display: flex;
+      }
+      .nav-links a:not(.btn) {
+        height: auto;
+        overflow: visible;
+      }
+      .nav-links a:not(.btn) .nav-roll-inner span.nav-roll-clone {
+        display: none !important;
+      }
+      .nav-links a:not(.btn):hover .nav-roll-inner {
+        transform: none;
+      }
+      header {
+        padding: 110px 20px 50px;
+      }
+      #about, #services, #process, #categories, #portfolio, #testimonial, #contact {
+        padding: 80px 0;
+      }
+      .about-flex {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .about-text h2 {
+        text-align: center;
+      }
+      .about-text h2::after {
+        margin: 14px auto 0;
+      }
+      .about-image-wrapper {
+        max-width: 480px;
+        margin: 0 auto;
+      }
+      .about-metrics {
+        text-align: center;
+        padding: 20px 14px;
+      }
+      .metric-item::after {
+        display: none !important;
+      }
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+      .service-card {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 28px 14px;
+      }
+      .service-card:hover {
+        padding-left: 20px;
+      }
+      .categories-grid {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+        gap: 14px;
+      }
+      .category-card {
+        width: 100%;
+        justify-content: center;
+        padding: 16px 20px;
+        font-size: 1.45rem;
+      }
+      .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .contact-info {
+        position: static;
+        text-align: center;
+      }
+      .contact-info h3::after {
+        margin: 14px auto 0;
+      }
+      .contact-form-container {
+        padding: 30px 20px;
+      }
+      .contact-form {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      .form-group.full-width {
+        grid-column: span 1;
+      }
+      .portfolio-item,
+      .portfolio-grid.filtered .portfolio-item {
+        grid-column: span 12 !important;
+        height: 280px !important;
+      }
+      .portfolio-overlay {
+        opacity: 1;
+        padding: 18px 20px;
+      }
+      .lightbox-nav {
+        width: 40px;
+        height: 40px;
+        font-size: 1.15rem;
+      }
+      .lightbox-prev { left: 10px; }
+      .lightbox-next { right: 10px; }
+      .whatsapp {
+        bottom: 20px;
+        right: 18px;
+        width: 46px;
+        height: 46px;
+      }
+      .whatsapp.shifted {
+        bottom: 80px;
+      }
+      .scroll-to-top {
+        bottom: 20px;
+        right: 18px;
+        width: 46px;
+        height: 46px;
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav id="main-nav">
+    <div class="logo-container">
+      <a href="#home"><img src="assets/images/logo/logo.png" alt="FLERA Experiences Logo"></a>
+    </div>
+    <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+    <div class="nav-links" id="nav-links">
+      <a href="#about" class="nav-item"><span class="nav-roll-inner"><span>About</span><span class="nav-roll-clone" aria-hidden="true">About</span></span></a>
+      <a href="#services" class="nav-item"><span class="nav-roll-inner"><span>Services</span><span class="nav-roll-clone" aria-hidden="true">Services</span></span></a>
+      <a href="#process" class="nav-item"><span class="nav-roll-inner"><span>Process</span><span class="nav-roll-clone" aria-hidden="true">Process</span></span></a>
+      <a href="#portfolio" class="nav-item"><span class="nav-roll-inner"><span>Portfolio</span><span class="nav-roll-clone" aria-hidden="true">Portfolio</span></span></a>
+      <a href="#contact" class="nav-item"><span class="nav-roll-inner"><span>Contact</span><span class="nav-roll-clone" aria-hidden="true">Contact</span></span></a>
+    </div>
+  </nav>
+
+  <header id="home">
+    <div class="hero-bg-layer" id="heroBgLayer" aria-hidden="true"></div>
+    <div class="hero-ambient-orb hero-orb-1" aria-hidden="true"></div>
+    <div class="hero-ambient-orb hero-orb-2" aria-hidden="true"></div>
+    <div class="hero-content">
+      <h1 id="heroHeadline">Not just Events. Experiences where laughter, stories and joy feel like home.</h1>
+      <p>Rooted in tradition. Created to be felt.</p>
+      <div class="hero-cta-group">
+        <a href="#contact" class="btn">Start Planning Your Story</a>
+        <a href="#portfolio" class="btn btn-outline">Explore Curated Work</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container fade-in">
+      <div class="about-flex">
+        <div class="about-image-wrapper">
+          <img src="assets/images/branding/branding-elements.webp" alt="FLERA Experiences" loading="lazy">
+        </div>
+        <div class="about-text">
+          <span class="eyebrow">One Team &bull; Complete Ownership</span>
+          <h2>About Flera</h2>
+          <p>At Flera, we believe an event is more than just a date on the calendar; it is a collection of moments defined by lifetime memories.</p>
+          <p>Our team provides a seamless, stress-free management experience, ensuring you are a guest at your own celebration. Every element is handled with clarity, structure, and thoughtful care from start to finish.</p>
+          <div class="about-metrics" id="aboutMetrics">
+            <div class="metric-item">
+              <span class="metric-label">Events Curated</span>
+              <span class="metric-number"><span class="counter-val" data-target="80" data-pad="0">0</span><span class="metric-suffix">+</span></span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">Bespoke Design</span>
+              <span class="metric-number"><span class="counter-val" data-target="100" data-pad="0">0</span><span class="metric-suffix">%</span></span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">Core Services</span>
+              <span class="metric-number"><span class="counter-val" data-target="6" data-pad="2">00</span></span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">Point of Contact</span>
+              <span class="metric-number"><span class="counter-val" data-target="1" data-pad="2">00</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container fade-in">
+      <div class="section-header">
+        <span class="eyebrow">What We Do</span>
+        <h2>Full-Service Excellence</h2>
+        <p class="section-subtitle">Six core services owned and delivered by a single dedicated team, ensuring a unified standard of care throughout your celebration.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card"><h3>Concept & Design</h3><p>Original creative themes, spatial layouts, and mood boards crafted around your traditions and story.</p></div>
+        <div class="service-card"><h3>Decor & Styling</h3><p>Bespoke floral artistry, handcrafted installations, and cohesive stage styling designed to be felt.</p></div>
+        <div class="service-card"><h3>Coordination</h3><p>End-to-end vendor alignment, production schedules, and calm on-ground orchestration from start to finish.</p></div>
+        <div class="service-card"><h3>Guest Experience</h3><p>Warm hospitality, curated live entertainment, and thoughtful touchpoints that make every guest feel at home.</p></div>
+        <div class="service-card"><h3>Custom Celebrations</h3><p>Tailored celebrations for weddings, engagements, milestone birthdays, and intimate family gatherings.</p></div>
+        <div class="service-card"><h3>Bespoke Gifting & Logistics</h3><p>Thoughtfully curated hampers, guest travel, and timeline logistics for effortless comfort.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container fade-in">
+      <div class="section-header">
+        <span class="eyebrow">How It Comes Together</span>
+        <h2>Our Considered Approach</h2>
+        <p class="section-subtitle">From shaping the first spark of an idea to delivering it seamlessly on the day, every stage is guided by clarity and intent.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-step">
+          <div>
+            <span class="process-num">01</span>
+            <h3>Strategy & Alignment</h3>
+            <p>Aligning your vision, traditions, and guest sensibilities to establish a clear, purposeful creative direction.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div>
+            <span class="process-num">02</span>
+            <h3>Concept & Design</h3>
+            <p>Translating your story into spatial blueprints, bespoke floral palettes, and cohesive visual styling.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div>
+            <span class="process-num">03</span>
+            <h3>Planning & Coordination</h3>
+            <p>Streamlining artisans, vendors, hospitality, and run-of-show timelines for calm, structured preparation.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div>
+            <span class="process-num">04</span>
+            <h3>Execution & Delivery</h3>
+            <p>On-ground orchestration with quiet precision so you remain fully present as a guest at your own celebration.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="container fade-in">
+      <div class="section-header">
+        <span class="eyebrow">Celebrations We Craft</span>
+        <h2>Curated Occasions</h2>
+        <p class="section-subtitle">Select an occasion below to start planning with that event type pre-selected for you.</p>
+      </div>
+      <div class="categories-grid">
+        <button type="button" class="category-card" data-event-select="Wedding">Weddings</button>
+        <button type="button" class="category-card" data-event-select="Traditional">Cultural Gatherings</button>
+        <button type="button" class="category-card" data-event-select="Traditional">Community</button>
+        <button type="button" class="category-card" data-event-select="Corporate">Corporate</button>
+        <button type="button" class="category-card" data-event-select="Parties">Parties</button>      
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="container fade-in">
+      <div class="section-header">
+        <span class="eyebrow">Selected Moments</span>
+        <h2>Experiences Curated</h2>
+      </div>
+      <div class="portfolio-retrospective" id="portfolioRetrospective" aria-label="Retrospective celebration motion reel">
+        <div class="retrospective-header">
+          <span class="retrospective-title">Every frame holds a memory.</span>
+        </div>
+        <div class="retrospective-track-wrap">
+          <div class="retrospective-track" id="retrospectiveTrack"></div>
+        </div>
+      </div>
+      <div class="portfolio-cta-wrap">
+        <button type="button" class="btn" id="allMomentsBtn">All Moments</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonial">
+    <div class="container fade-in">
+      <div class="testimonial-box">
+        <span class="eyebrow">Client Words</span>
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <div class="testimonial-slide active">
+          <blockquote class="testimonial-quote">
+            What stood out was how everything just felt right. Nothing was overdone, yet every detail had so much warmth and thought behind it. We actually got to be guests at our own celebration.
+          </blockquote>
+          <p class="testimonial-author">&mdash; Ananya &amp; Karthik &bull; Engagement &amp; Sangeet</p>
+        </div>
+        <div class="testimonial-slide">
+          <blockquote class="testimonial-quote">
+            From the marigold floral styling to how smoothly our family elders were cared for, FLERA handled every moment without a hint of stress. It truly felt like home.
+          </blockquote>
+          <p class="testimonial-author">&mdash; Reddy Family &bull; Traditional Ceremony, Hyderabad</p>
+        </div>
+        <div class="testimonial-slide">
+          <blockquote class="testimonial-quote">
+            One point of contact made all the difference. Their spatial layout, pastel palette, and calm execution turned our milestone gathering into a memory everyone still talks about.
+          </blockquote>
+          <p class="testimonial-author">&mdash; Sneha &amp; Vikram &bull; Milestone Celebration</p>
+        </div>
+        <div class="testimonial-slide">
+          <blockquote class="testimonial-quote">
+            We walked into our engagement venue and were genuinely speechless. The terracotta palette, entrance installation, and effortless pacing felt elevated yet deeply personal.
+          </blockquote>
+          <p class="testimonial-author">&mdash; Ananya &amp; Karthik &bull; Engagement Ceremony, Jubilee Hills</p>
+        </div>
+        <div class="testimonial-slide">
+          <blockquote class="testimonial-quote">
+            Every visual detail—from the custom print collateral to the warm lighting—looked like it came straight out of an editorial magazine. Zero clutter, just pure warmth and precision.
+          </blockquote>
+          <p class="testimonial-author">&mdash; Meera &amp; Rohan &bull; Reception Dinner, Hyderabad</p>
+        </div>
+        <div class="testimonial-slide">
+          <blockquote class="testimonial-quote">
+            Planning an intimate celebration from abroad could have been overwhelming, but FLERA's calm coordination and eye for cohesive design made the entire weekend seamless.
+          </blockquote>
+          <p class="testimonial-author">&mdash; Kavitha &amp; Arjun &bull; Intimate Wedding, Gachibowli</p>
+        </div>
+        <div class="testimonial-slide">
+          <blockquote class="testimonial-quote">
+            They have a rare gift for translating a vague mood board into a living space. Our guests are still asking about the stage backdrop and how warmly everything flowed.
+          </blockquote>
+          <p class="testimonial-author">&mdash; Rao Family &bull; Retirement Celebration, Banjara Hills</p>
+        </div>
+        <div class="testimonial-slide">
+          <blockquote class="testimonial-quote">
+            From our very first call to the final send-off, nothing ever felt rushed or templated. Every corner was styled with intention, and we actually got to enjoy our own event.
+          </blockquote>
+          <p class="testimonial-author">&mdash; Divya &amp; Siddharth &bull; Sangeet &amp; Cocktail Night, Hyderabad</p>
+        </div>
+        <div class="testimonial-dots" id="testimonial-dots" role="tablist" aria-label="Client testimonials">
+          <button type="button" class="testimonial-dot active" data-slide="0" aria-label="Testimonial 1"></button>
+          <button type="button" class="testimonial-dot" data-slide="1" aria-label="Testimonial 2"></button>
+          <button type="button" class="testimonial-dot" data-slide="2" aria-label="Testimonial 3"></button>
+          <button type="button" class="testimonial-dot" data-slide="3" aria-label="Testimonial 4"></button>
+          <button type="button" class="testimonial-dot" data-slide="4" aria-label="Testimonial 5"></button>
+          <button type="button" class="testimonial-dot" data-slide="5" aria-label="Testimonial 6"></button>
+          <button type="button" class="testimonial-dot" data-slide="6" aria-label="Testimonial 7"></button>
+          <button type="button" class="testimonial-dot" data-slide="7" aria-label="Testimonial 8"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container fade-in">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Let’s Plan Together</h3>
+          <p>Ready to bring your vision to life? Fill out the form, and our team will reach out within 24 hours.</p>
+          <p style="margin-top: 24px;"><strong>Email:</strong> <a href="mailto:hello@flera.in" class="contact-direct-link">hello@flera.in</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+917075387765" class="contact-direct-link">+91 70753 87765</a></p>
+          <p><strong>Studio:</strong> Hyderabad, Telangana</p>
+        </div>
+        <div class="contact-form-container">
+          <div id="formStatus"></div>
+          <form id="contactForm" class="contact-form">
+            <div class="hp-field">
+              <input type="text" id="b_address" name="b_address" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="event_type">Event Type</label>
+              <select id="event_type" name="event_type">
+                <option value="" disabled selected>Select Event Type</option>
+                <option value="Wedding">Wedding</option>
+                <option value="Corporate">Corporate</option>
+                <option value="Traditional">Traditional</option>
+                <option value="Sangeeth/Haldi">Sangeeth/Haldi</option>
+                <option value="Parties">Parties</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Event Date</label>
+              <input type="date" id="date" name="date">
+            </div>
+            <div class="form-group full-width">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="3" placeholder="Tell us about your event expectations, venue, and guest count..."></textarea>
+            </div>
+            <div class="form-group full-width">
+              <button type="submit" id="submitBtn" class="btn">Submit Inquiry</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/flera.xp/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.282.11-.705.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/company/flera-experiences/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+          </svg>
+        </a>
+      </div>
+      <p>&copy; 2026 FLERA | We Curate Experiences</p>
+      <a href="privacy-policy.html" class="footer-policy-link">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <!-- Full Gallery Modal (All Moments) -->
+  <div class="full-gallery-modal" id="fullGalleryModal" role="dialog" aria-modal="true" aria-label="All portfolio moments">
+    <button type="button" class="full-gallery-close" id="fullGalleryClose" aria-label="Close gallery">&times;</button>
+    <div class="full-gallery-header">
+      <h3>All Moments</h3>
+    </div>
+    <div class="full-gallery-grid" id="fullGalleryGrid"></div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Portfolio image preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8592;</button>
+    <div class="lightbox-inner">
+      <div class="img-shield" style="display:inline-block;"><img id="lightboxImg" src="" alt="FLERA Curated Setup" draggable="false" oncontextmenu="return false;"></div>
+      <div class="lightbox-meta">
+        <span id="lightboxTag"></span>
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8594;</button>
+  </div>
+
+  <a href="https://api.whatsapp.com/send/?phone=917075387765&text=Hi+Flera%2C+I+would+like+to+plan+an+event.&type=phone_number&app_absent=0" class="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with FLERA on WhatsApp">
+    <img src="assets/images/icons/whatsapp.png" style="width: 30px;" alt="WhatsApp">
+  </a>
+
+  <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+    &#8593;
+  </button>
+
+  <script>
+    // 0. 23-Layers Style Kinetic Hero Headline Word Reveal & Subtle Parallax
+    const heroHeadline = document.getElementById('heroHeadline');
+    if (heroHeadline) {
+      const words = heroHeadline.textContent.trim().split(/\s+/);
+      heroHeadline.innerHTML = words
+        .map((word, i) => `<span class="hero-word-mask"><span class="hero-word" style="--word-i:${i}">${word}</span></span>`)
+        .join(' ');
+    }
+
+    const heroSection = document.getElementById('home');
+    const heroBgLayer = document.getElementById('heroBgLayer');
+    if (heroSection && heroBgLayer && window.matchMedia('(pointer: fine)').matches) {
+      heroSection.addEventListener('mousemove', (e) => {
+        const rect = heroSection.getBoundingClientRect();
+        const relX = (e.clientX - rect.left) / rect.width - 0.5;
+        const relY = (e.clientY - rect.top) / rect.height - 0.5;
+        heroBgLayer.style.transform = `translate3d(${(-relX * 22).toFixed(1)}px, ${(-relY * 18).toFixed(1)}px, 0)`;
+      }, { passive: true });
+
+      heroSection.addEventListener('mouseleave', () => {
+        heroBgLayer.style.transform = 'translate3d(0, 0, 0)';
+      });
+    }
+
+    // 1. Navigation, Mobile Menu, and Accessibility
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    const contactForm = document.getElementById('contactForm');
+    const statusMsg = document.getElementById('formStatus');
+    const scrollTopBtn = document.getElementById('scrollToTop');
+    const whatsappBtn = document.querySelector('.whatsapp');
+
+    if (mobileMenu) {
+      mobileMenu.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('active');
+        mobileMenu.setAttribute('aria-expanded', isOpen);
+      });
+    }
+
+    document.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        const href = link.getAttribute('href');
+
+        if (navLinks && navLinks.classList.contains('active')) {
+          navLinks.classList.remove('active');
+          if (mobileMenu) mobileMenu.setAttribute('aria-expanded', 'false');
+        }
+
+        if (href === '#home' || link.closest('.logo-container')) {
+          if (contactForm) contactForm.reset();
+          if (statusMsg) statusMsg.style.display = 'none';
+        }
+      });
+    });
+
+    // 2. Dynamic Portfolio Loading (20 images: img (1).webp ... img (20).webp) & Lightbox
+    const totalPortfolioImages = 20;
+    const portfolioItemsData = Array.from({ length: totalPortfolioImages }, (_, i) => {
+      const num = i + 1;
+      return {
+        file: `img (${num}).webp`,
+        category: 'Curated Experience',
+        title: '',
+        year: num <= 10 ? '2026' : '2025'
+      };
+    });
+
+    const lightboxModal = document.getElementById('lightboxModal');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxTag = document.getElementById('lightboxTag');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    let currentLightboxIndex = 0;
+
+    function openLightbox(index) {
+      currentLightboxIndex = (index + portfolioItemsData.length) % portfolioItemsData.length;
+      const item = portfolioItemsData[currentLightboxIndex];
+      lightboxImg.src = `assets/images/portfolio/${encodeURIComponent(item.file)}`;
+      lightboxImg.alt = 'FLERA Curated Setup';
+      lightboxTag.textContent = item.category;
+      lightboxCaption.textContent = item.title;
+      lightboxCaption.style.display = item.title ? '' : 'none';
+      lightboxModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.remove('open');
+      if (!fullGalleryModal || !fullGalleryModal.classList.contains('open')) {
+        document.body.style.overflow = '';
+      }
+    }
+
+    const retrospectiveTrack = document.getElementById('retrospectiveTrack');
+    if (retrospectiveTrack) {
+      const reelList = [...portfolioItemsData, ...portfolioItemsData];
+      reelList.forEach((frame, i) => {
+        const originalIdx = i % portfolioItemsData.length;
+        const el = document.createElement('div');
+        el.className = 'retrospective-frame';
+        el.innerHTML = `
+          <img src="assets/images/portfolio/${encodeURIComponent(frame.file)}" alt="FLERA Curated Setup" loading="lazy">
+        `;
+        el.addEventListener('click', () => openLightbox(originalIdx));
+        retrospectiveTrack.appendChild(el);
+      });
+    }
+
+
+
+    // All Moments Full Gallery Modal
+    const allMomentsBtn = document.getElementById('allMomentsBtn');
+    const fullGalleryModal = document.getElementById('fullGalleryModal');
+    const fullGalleryGrid = document.getElementById('fullGalleryGrid');
+    const fullGalleryClose = document.getElementById('fullGalleryClose');
+
+    function populateFullGallery() {
+      if (!fullGalleryGrid || fullGalleryGrid.children.length > 0) return;
+      portfolioItemsData.forEach((item, idx) => {
+        const card = document.createElement('div');
+        card.className = 'full-gallery-item img-shield';
+        card.innerHTML = `<img src="assets/images/portfolio/${encodeURIComponent(item.file)}" alt="FLERA Curated Setup" loading="lazy" draggable="false">`;
+        card.addEventListener('contextmenu', (e) => e.preventDefault());
+        card.addEventListener('dragstart', (e) => e.preventDefault());
+        card.addEventListener('click', () => openLightbox(idx));
+        fullGalleryGrid.appendChild(card);
+      });
+    }
+
+    function openFullGallery() {
+      populateFullGallery();
+      fullGalleryModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeFullGallery() {
+      fullGalleryModal.classList.remove('open');
+      if (!lightboxModal || !lightboxModal.classList.contains('open')) {
+        document.body.style.overflow = '';
+      }
+    }
+
+    if (allMomentsBtn && fullGalleryModal) {
+      allMomentsBtn.addEventListener('click', openFullGallery);
+      fullGalleryClose.addEventListener('click', closeFullGallery);
+      fullGalleryModal.addEventListener('click', (e) => {
+        if (e.target === fullGalleryModal) closeFullGallery();
+      });
+    }
+
+    // Deter right-click save & drag-to-save on portfolio images
+    document.addEventListener('contextmenu', (e) => {
+      if (e.target.closest('#portfolio, #fullGalleryModal, #lightboxModal')) {
+        e.preventDefault();
+      }
+    });
+    document.addEventListener('dragstart', (e) => {
+      if (e.target.closest('#portfolio, #fullGalleryModal, #lightboxModal')) {
+        e.preventDefault();
+      }
+    });
+
+    if (lightboxModal) {
+      document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+      document.getElementById('lightboxPrev').addEventListener('click', () => openLightbox(currentLightboxIndex - 1));
+      document.getElementById('lightboxNext').addEventListener('click', () => openLightbox(currentLightboxIndex + 1));
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (lightboxModal.classList.contains('open')) {
+            closeLightbox();
+          } else if (fullGalleryModal && fullGalleryModal.classList.contains('open')) {
+            closeFullGallery();
+          }
+          return;
+        }
+        if (!lightboxModal.classList.contains('open')) return;
+        if (e.key === 'ArrowLeft') openLightbox(currentLightboxIndex - 1);
+        if (e.key === 'ArrowRight') openLightbox(currentLightboxIndex + 1);
+      });
+    }
+
+    // 2b. Interactive Occasion Pills -> Pre-fill Contact Event Type
+    document.querySelectorAll('.category-card[data-event-select]').forEach(pill => {
+      pill.addEventListener('click', () => {
+        const selectedType = pill.dataset.eventSelect;
+        const eventSelect = document.getElementById('event_type');
+        const contactSection = document.getElementById('contact');
+        if (eventSelect && selectedType) {
+          eventSelect.value = selectedType;
+        }
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // 2c. Client Testimonial Carousel
+    const slides = document.querySelectorAll('.testimonial-slide');
+    const dots = document.querySelectorAll('.testimonial-dot');
+    let activeSlide = 0;
+
+    function showSlide(index) {
+      if (!slides.length) return;
+      activeSlide = (index + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle('active', i === activeSlide));
+      dots.forEach((d, i) => d.classList.toggle('active', i === activeSlide));
+    }
+
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => showSlide(Number(dot.dataset.slide)));
+    });
+
+    if (slides.length > 1) {
+      setInterval(() => showSlide(activeSlide + 1), 6500);
+    }
+
+    // 3. Strict Phone & Local Timezone Date Validation
+    const phoneInput = document.getElementById('phone');
+    if (phoneInput) {
+      phoneInput.addEventListener('input', function () {
+        this.value = this.value.replace(/\D/g, ''); 
+        if (this.value.length > 10) this.value = this.value.slice(0, 10);
+      });
+    }
+
+    const datePicker = document.getElementById('date');
+    if (datePicker) {
+      const today = new Date();
+      const localYear = today.getFullYear();
+      const localMonth = String(today.getMonth() + 1).padStart(2, '0');
+      const localDay = String(today.getDate()).padStart(2, '0');
+      datePicker.min = `${localYear}-${localMonth}-${localDay}`;
+    }
+
+    // 4. Scroll Tracking & Floating Actions
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('main-nav');
+      const navItems = document.querySelectorAll('.nav-item');
+      
+      if (window.pageYOffset > 80) {
+        nav.classList.add('scrolled');
+        scrollTopBtn.classList.add('visible');
+        if (whatsappBtn) whatsappBtn.classList.add('shifted');
+      } else {
+        nav.classList.remove('scrolled');
+        scrollTopBtn.classList.remove('visible');
+        if (whatsappBtn) whatsappBtn.classList.remove('shifted');
+      }
+
+      if (window.pageYOffset < 300) {
+        navItems.forEach(a => a.classList.remove('active'));
+      }
+    }, { passive: true });
+
+    if (scrollTopBtn) {
+      scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    // 5. Intersection Observer
+    const fadeObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          fadeObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.fade-in').forEach(el => fadeObserver.observe(el));
+
+    const navObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          if (id && id !== 'home') {
+            document.querySelectorAll('.nav-item').forEach(a => {
+              a.classList.toggle('active', a.getAttribute('href') === `#${id}`);
+            });
+          }
+        }
+      });
+    }, { threshold: 0.25, rootMargin: "-10% 0px -20% 0px" });
+
+    document.querySelectorAll('section').forEach(el => navObserver.observe(el));
+
+    // 5b. Metrics Count-Up (triggers on load if visible, and when scrolled into view)
+    const metricsContainer = document.getElementById('aboutMetrics');
+    if (metricsContainer) {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let hasAnimatedMetrics = false;
+
+      const formatMetric = (value, pad) => {
+        const rounded = Math.round(value);
+        return pad === '2' ? String(rounded).padStart(2, '0') : String(rounded);
+      };
+
+      const animateCounters = () => {
+        if (hasAnimatedMetrics) return;
+        hasAnimatedMetrics = true;
+
+        metricsContainer.querySelectorAll('.counter-val').forEach((el) => {
+          const target = Number(el.dataset.target || 0);
+          const pad = el.dataset.pad || '0';
+          if (prefersReduced) {
+            el.textContent = formatMetric(target, pad);
+            return;
+          }
+          const duration = 1800;
+          const start = performance.now();
+
+          const tick = (now) => {
+            const progress = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = formatMetric(target * eased, pad);
+            if (progress < 1) {
+              requestAnimationFrame(tick);
+            } else {
+              el.textContent = formatMetric(target, pad);
+            }
+          };
+          requestAnimationFrame(tick);
+        });
+      };
+
+      // Trigger immediately when the section enters view (including on refresh/landing)
+      const metricsObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            animateCounters();
+            metricsObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.25 });
+
+      metricsObserver.observe(metricsContainer);
+    }
+
+    // 6. Contact Form Submission via EmailJS
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        // Bot Honeypot Trap
+        if (this.elements['b_address'] && this.elements['b_address'].value !== "") {
+          this.reset();
+          return;
+        }
+
+        const btn = document.getElementById('submitBtn');
+        const status = document.getElementById('formStatus');
+
+        btn.innerText = "Sending...";
+        btn.disabled = true;
+
+        const templateParams = {
+          from_name: this.elements['name'].value,
+          phone: this.elements['phone'].value,
+          reply_to: this.elements['email'].value,
+          event_type: this.elements['event_type'].value || 'Not specified',
+          event_date: this.elements['date'].value || 'Not specified',
+          message: this.elements['message'].value
+        };
+
+        emailjs.send('service_rw2unku', 'template_cnu4a97', templateParams)
+          .then(() => {
+            status.style.display = "block";
+            status.innerText = "Thank you! Your inquiry has been sent to the FLERA team.";
+            status.style.background = "#eaf6ed";
+            status.style.color = "#19582d";
+            contactForm.reset();
+          })
+          .catch((err) => {
+            console.error("EmailJS Error:", err);
+            status.style.display = "block";
+            status.innerText = "Unable to send right now. Please reach us via WhatsApp or hello@flera.in.";
+            status.style.background = "#fdf2f2";
+            status.style.color = "#991b1b";
+          })
+          .finally(() => {
+            btn.innerText = "Submit Inquiry";
+            btn.disabled = false;
+          });
+      });
+    }
+  </script>
+</body>
+</html>
